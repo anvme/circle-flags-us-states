@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <mask id="a">
+    <circle cx="256" cy="256" r="256" fill="#fff" />
+  </mask>
+  <g mask="url(#a)">
+    <path fill="#0052b4" d="M0 0h512v512H0z" />
+    <path fill="#eeeeee" d="m256 308-35 11-41-39 3-28-57 53 9-28-69 55 50-95 44-117q19-32 30 16l15 77 24 14 27-27Zm0 0 35 11 41-39-3-28 57 53-9-28 69 55-50-95-44-117q-19-32-30 16l-15 77-24 14-27-27Z" />
+    <path fill="#eeeeee" d="m228 260 12-30q18-17-2-90-12-60 28-65 39-2 40 49l-32 26 35 102-32 25Z" />
+    <path fill="#ff9811" d="M269 122q41 3 23 90l-28-71Z" />
+    <circle cx="278" cy="112" r="6" fill="#333333" />
+    <path fill="#0052b4" d="M169 321q16-61 45-59l42-11 43 11q35 4 46 59Z" />
+    <g transform="translate(210 300)">
+      <circle r="19" fill="#eeeeee" />
+      <path fill="#eeeeee" d="M-12 7h24l5 22h-34Z" />
+      <path fill="#ffda44" d="M-7-17 4-35l9 22Z" />
+    </g>
+    <g transform="translate(256 283)">
+      <circle r="19" fill="#eeeeee" />
+      <path fill="#eeeeee" d="M-12 7h24l5 22h-34Z" />
+      <path fill="#ffda44" d="M-7-17 4-35l9 22Z" />
+    </g>
+    <g transform="translate(302 300)">
+      <circle r="19" fill="#eeeeee" />
+      <path fill="#eeeeee" d="M-12 7h24l5 22h-34Z" />
+      <path fill="#ffda44" d="M-7-17 4-35l9 22Z" />
+    </g>
+    <path fill="#d80027" d="M253 210q-17 26 0 26t0-26m-24 12q-13 20 0 20t0-20m48 0q-13 20 0 20t0-20" />
+    <path fill="#ff9811" d="M151 299q10 76 105 76t105-76q-105 40-210 0" />
+    <path fill="#eeeeee" d="M106 357q150 102 300 0l18-6-6 18.6 12.2 11.4-25.2 6q-149 102-299 0l-25.2-6L93 369.6 87 351Z" />
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <mask id="a">
+    <circle cx="256" cy="256" r="256" fill="#fff" />
+  </mask>
+  <g mask="url(#a)">
+    <path fill="#338af3" d="M0 0h512v512H0z" />
+    <path fill="#ffda44" d="m256 71 231 185-231 185L25 256Z" />
+    <path fill="#333333" d="M211 172h87.5l-13.6 18h-56.1Zm39.9-52.6h9.3V166H251Zm-6.8 16.1v29.8h-28Zm23-8.5 27.1 38.3h-27.1Z" />
+    <g transform="matrix(.84 0 0 .84 158 175)">
+      <path fill="#333333" d="M-23 99h46l2 79H6l-6-55-9 55h-21Z" />
+      <path fill="#d80027" d="M-17 48h34l23 15 20-10 8 13-30 18-21-12 6 36h-46l3-37-16 24-12-10Z" />
+      <circle cy="24" r="18" fill="#ff9811" />
+      <path fill="#333333" d="M-30 10h14l3-10h27l5 10h10v11h-59Z" />
+    </g>
+    <g transform="matrix(-.84 0 0 .84 354 175)">
+      <path fill="#496e2d" d="M-23 99h46l2 79H6l-6-55-9 55h-21Z" />
+      <path fill="#496e2d" d="M-17 48h34l23 15 20-10 8 13-30 18-21-12 6 36h-46l3-37-16 24-12-10Z" />
+      <circle cy="24" r="18" fill="#ff9811" />
+      <path fill="#333333" d="M-30 10h14l3-10h27l5 10h10v11h-59Z" />
+    </g>
+    <path fill="#333333" d="M197.5 211h117v64.7q0 36.6-58.5 57.3-58.5-20.7-58.5-57.3Z" />
+    <path fill="#eeeeee" d="M206 222h100v73q-50 49-100 0Z" />
+    <path fill="#6da544" d="M206 292h100q-50 58-100 0" />
+    <path fill="#338af3" d="M206 240h100v18H206Z" />
+    <path fill="#333333" d="M231 269h40l13-9 7 12-13 8v18h-9v-10h-25v10h-10Z" />
+    <path fill="#eeeeee" d="M179 332q77 48 154 0l15-6-6 11.2 10.2 6.8-21 6Q256 398 179 350l-21-6 10.2-6.8-6-11.2Z" />
+  </g>
+</svg>

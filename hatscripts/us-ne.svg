@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <mask id="a">
+    <circle cx="256" cy="256" r="256" fill="#fff" />
+  </mask>
+  <g mask="url(#a)">
+    <path fill="#0052b4" d="M0 0h512v512H0z" />
+    <circle cx="256" cy="256" r="178" fill="#ffda44" />
+    <circle cx="256" cy="256" r="165" fill="#0052b4" />
+    <circle cx="256" cy="256" r="143" fill="#ffda44" />
+    <circle cx="256" cy="256" r="134" fill="#0052b4" />
+    <path fill="#ffda44" d="m143 209 54-54 33 26 35-35 73 68h-28l-45-41-35 34-33-24-29 26Zm-8 29h37v15h-37Zm8 27h25v14h-25Zm172 0h50v14h-50Zm5-27h59v15h-59Z" />
+    <path fill="#0052b4" d="M158 251q-1-40 51-40h54l41 23-14 55h-51v37h-74Z" />
+    <path fill="#ffda44" d="M198 271h24l9 30-12 20 21 46h-24l-17-35-13 21-17-13 14-29Z" />
+    <circle cx="211" cy="244" r="18" fill="#ffda44" />
+    <path fill="#ffda44" d="m208 274 37-9 21-34 14 9-20 40-44 16Zm42-46 11-19 41 24-11 19Zm-3 73h88l-16 20h-19l12 29h-50l14-29h-16Z" />
+  </g>
+</svg>

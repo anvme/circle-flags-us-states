@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <mask id="a" fill="#fff">
+    <rect id="b" width="512" height="512" rx="256" />
+  </mask>
+  <g mask="url(#a)">
+    <path fill="#0052b4" d="M0 0h512v512H0z" />
+    <path fill="#eeeeee" d="M34 34h444v444H34z" />
+
+    <use href="#b" fill="none" stroke="#0052b4" stroke-width="68" />
+
+    <path fill="#496e2d"
+      d="M270 413Q87 414 70 233l26 14-4-82 26 21 12-29 16 60-17-3 13 62-21-5 32 39-18 9 48 18 13 34 36-3Z" />
+    <circle cx="109" cy="219" r="17" fill="#d80027" />
+    <circle cx="109" cy="219" r="6" fill="#ffda44" />
+    <g transform="rotate(-29 256 256)">
+      <circle cx="109" cy="219" r="17" fill="#d80027" />
+      <circle cx="109" cy="219" r="6" fill="#ffda44" />
+    </g>
+    <g transform="rotate(-58 256 256)">
+      <circle cx="109" cy="219" r="17" fill="#d80027" />
+      <circle cx="109" cy="219" r="6" fill="#ffda44" />
+    </g>
+    <path fill="#496e2d"
+      d="M242 413q183 1 200-180l-26 14 4-82-26 21-12-29-16 60 17-3-13 62 21-5-32 39 18 9-48 18-13 34-36-3Z" />
+    <g transform="matrix(-1 0 0 1 512 0)">
+      <circle cx="109" cy="219" r="17" fill="#d80027" />
+      <circle cx="109" cy="219" r="6" fill="#ffda44" />
+    </g>
+    <g transform="rotate(29 0 1245.9)scale(-1 1)">
+      <circle cx="109" cy="219" r="17" fill="#d80027" />
+      <circle cx="109" cy="219" r="6" fill="#ffda44" />
+    </g>
+    <g transform="rotate(58 0 717.8)scale(-1 1)">
+      <circle cx="109" cy="219" r="17" fill="#d80027" />
+      <circle cx="109" cy="219" r="6" fill="#ffda44" />
+    </g>
+    <path fill="#d80027" d="M158 116q98-54 196 0l20-6-6 15.5 13.6 9.5-28 6Q256 87 158 141l-28-6 13.6-9.5-6-15.5Z" />
+    <path fill="#acabb1" d="m187 299 15-80 22-23h66l27 50 1 53Z" />
+    <path fill="#6da544" d="M147 288h218l-42 36H191Z" />
+    <g transform="matrix(.78 0 0 .78 170 166)">
+      <path fill="#ff9811" d="M-23 99h46l2 79H6l-6-55-9 55h-21Z" />
+      <path fill="#496e2d" d="M-17 48h34l23 15 20-10 8 13-30 18-21-12 6 36h-46l3-37-16 24-12-10Z" />
+      <circle cy="24" r="18" fill="#ff9811" />
+      <path fill="#ffda44" d="M-30 10h14l3-10h27l5 10h10v11h-59Z" />
+    </g>
+    <g transform="matrix(-.78 0 0 .78 342 166)">
+      <path fill="#0052b4" d="M-23 99h46l2 79H6l-6-55-9 55h-21Z" />
+      <path fill="#d80027" d="M-17 48h34l23 15 20-10 8 13-30 18-21-12 6 36h-46l3-37-16 24-12-10Z" />
+      <circle cy="24" r="18" fill="#ff9811" />
+      <path fill="#333333" d="M-30 10h14l3-10h27l5 10h10v11h-59Z" />
+    </g>
+    <path fill="#333333" d="m188 336 126-75 6 10-118 80Z" />
+    <path fill="#333333" d="m324 336-126-75-6 10 118 80Z" />
+    <path fill="#d80027"
+      d="m232 289 13-26 23-11 13 40Zm-45.5 62q69.5 34 139 0l14-6-6 13.6 9.5 8.4-19.6 6q-67.4 34-136.9 0l-19.6-6 9.5-8.4-6-13.6Z" />
+  </g>
+</svg>

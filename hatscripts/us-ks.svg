@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <mask id="a">
+    <circle cx="256" cy="256" r="256" fill="#fff" />
+  </mask>
+  <g mask="url(#a)">
+    <path fill="#0052b4" d="M0 0h512v512H0z" />
+    <g transform="translate(0 7)">
+      <circle cx="256" cy="274" r="128" fill="#ffda44" />
+      <circle cx="256" cy="274" r="114" fill="#338af3" />
+      <clipPath id="ksa">
+        <circle cx="256" cy="274" r="114" />
+      </clipPath>
+      <g clip-path="url(#ksa)">
+        <circle cx="256" cy="250" r="75" fill="#ffda44" />
+        <path fill="#a2001d" d="m130 236 74-28 60 26 64-33 63 38v85H130Z" />
+        <path fill="#6da544" d="m116 252 107 10 152-23 19 172H120Z" />
+        <path fill="#338af3" d="m137 320 171-7 57-20-15 28-81 29-118 6Z" />
+        <g fill="#eeeeee" transform="matrix(.76 0 0 .76 252 301)">
+          <path d="M-42 1v-9q0-31 25-31h34q25 0 25 31v9Zm-13 9H56L44 26h-86Z" />
+          <circle cx="-30" cy="35" r="12" />
+          <circle cx="30" cy="35" r="12" />
+        </g>
+      </g>
+      <path fill="#6da544" d="M256 136q-38-35-81-21 37 30 81 21m0 0q38-35 81-21-37 30-81 21" />
+      <path fill="#ffda44" d="m256 43 8.2 15.7 14.6-10v17.6l17.5-2.1-8.2 15.6 16.5 6.3L290 96l11.8 13.3-17.6 2 4.3 17.3-16.6-6.3-4.2 17.2-11.7-13.3-11.7 13.3-4.2-17.2-16.6 6.3 4.3-17.2-17.6-2.1L222 96l-14.6-10 16.5-6.3-8.2-15.6 17.6 2.1V48.6l14.5 10.1Z" />
+      <circle cx="256" cy="92" r="35.3" fill="#ffda44" />
+      <circle cx="256" cy="92" r="22" fill="#a2001d" />
+      <path fill="#ffda44" d="M155 421h202v29H155z" />
+    </g>
+  </g>
+</svg>

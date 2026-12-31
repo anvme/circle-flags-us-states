@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <mask id="a">
+    <circle cx="256" cy="256" r="256" fill="#fff" />
+  </mask>
+  <g mask="url(#a)">
+    <path fill="#0052b4" d="M0 0h512v512H0z" />
+    <g transform="translate(0 -13.5)">
+      <circle cx="256" cy="235" r="134" fill="#ffda44" />
+      <circle cx="256" cy="235" r="125" fill="#eeeeee" />
+      <path fill="#ff9811" d="m200 206 28-14 12 11 7 47-10 4-3 78h-23l1-59h-26Z" />
+      <circle cx="228" cy="168" r="21" fill="#ff9811" />
+      <g fill="#0052b4" transform="matrix(-1 0 0 1 512 0)">
+        <path d="m200 206 28-14 12 11 7 47-10 4-3 78h-23l1-59h-26Z" />
+        <circle cx="228" cy="168" r="21" />
+      </g>
+      <path fill="#0052b4" d="m295 198-38 16-10-2-7 21 22 6 45-21Z" />
+      <path fill="#ff9811" d="m202 209 12-8 30 14 11-5 12 14-21 14-40-13Z" />
+      <path fill="#6da544" d="M66 215q27 135 168 184l-16 14Q84 378 66 215" />
+      <path fill="#6da544" d="M61 245q49 131 219 177l-4 16-76-28-58-6 15-14-52-15 15-13-43-31 19-3-33-34h19Z" />
+      <g fill="#ffda44">
+        <circle cx="67" cy="220" r="17" />
+        <circle cx="88" cy="237" r="17" />
+      </g>
+      <g fill="#ffda44" transform="rotate(-16 256 248)">
+        <circle cx="67" cy="220" r="17" />
+        <circle cx="88" cy="237" r="17" />
+      </g>
+      <g fill="#ffda44" transform="rotate(-32 256 248)">
+        <circle cx="67" cy="220" r="17" />
+        <circle cx="88" cy="237" r="17" />
+      </g>
+      <g fill="#ffda44" transform="rotate(-48 256 248)">
+        <circle cx="67" cy="220" r="17" />
+        <circle cx="88" cy="237" r="17" />
+      </g>
+      <path fill="#6da544" d="M446 215q-27 135-168 184l16 14q134-35 152-198" />
+      <path fill="#6da544" d="M451 245q-49 131-219 177l4 16 76-28 58-6-15-14 52-15-15-13 43-31-19-3 33-34h-19Z" />
+      <g fill="#ffda44" transform="matrix(-1 0 0 1 512 0)">
+        <circle cx="67" cy="220" r="17" />
+        <circle cx="88" cy="237" r="17" />
+      </g>
+      <g fill="#ffda44" transform="rotate(16 0 2069.5)scale(-1 1)">
+        <circle cx="67" cy="220" r="17" />
+        <circle cx="88" cy="237" r="17" />
+      </g>
+      <g fill="#ffda44" transform="rotate(32 0 1140.8)scale(-1 1)">
+        <circle cx="67" cy="220" r="17" />
+        <circle cx="88" cy="237" r="17" />
+      </g>
+      <g fill="#ffda44" transform="rotate(48 0 823)scale(-1 1)">
+        <circle cx="67" cy="220" r="17" />
+        <circle cx="88" cy="237" r="17" />
+      </g>
+    </g>
+  </g>
+</svg>
